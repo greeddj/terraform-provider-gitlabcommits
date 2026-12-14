@@ -8,8 +8,8 @@ Put these tools on `PATH`:
 
 - Go 1.27.5 or later. `go.mod` sets this version.
 - [`just`](https://github.com/casey/just).
-- `golangci-lint` v2, built with Go 1.27 or later. CI uses v2.15.0.
-- The `terraform` CLI. CI uses Terraform 1.17.2.
+- `golangci-lint` v2, built with Go 1.27 or later. CI uses v2.16.0.
+- The `terraform` CLI. CI uses Terraform 1.17.3.
 - `git`.
 
 The other tools run through `go tool`, so you do not install them.
