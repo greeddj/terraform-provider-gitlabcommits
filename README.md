@@ -128,7 +128,7 @@ A complete example is in [`examples/for_each/main.tf`](examples/for_each/main.tf
 
 ## Development
 
-To build and test the provider, you need Go 1.27.4 or later, `just`, `golangci-lint`, the `terraform` CLI and `git`.
+To build and test the provider, you need Go 1.27.5 or later, `just`, `golangci-lint`, the `terraform` CLI and `git`.
 
 ```bash
 just build   # check, lint and test, then a static binary in ./dist

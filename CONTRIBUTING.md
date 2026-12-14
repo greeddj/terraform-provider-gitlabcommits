@@ -6,7 +6,7 @@ For a bug report or a feature request, use the issue templates. For a security p
 
 Put these tools on `PATH`:
 
-- Go 1.27.4 or later. `go.mod` sets this version.
+- Go 1.27.5 or later. `go.mod` sets this version.
 - [`just`](https://github.com/casey/just).
 - `golangci-lint` v2, built with Go 1.27 or later. CI uses v2.15.0.
 - The `terraform` CLI. CI uses Terraform 1.17.2.
